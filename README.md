@@ -62,7 +62,7 @@ Use the **↑ ↓ arrow keys** to navigate and **Enter** to select.
 
 ### Calctool-cli launcher
 
-You can install the [calctool-cli](https://github.com/Becool-devvv) launcher from my github folow the instruction there.
+You can install the [calctool-cli](https://github.com/Becool-devvv/calctool-cli-launcher-MacOs) launcher from my github folow the instruction there.
 
 ## 🛠️ Tool Guide
 

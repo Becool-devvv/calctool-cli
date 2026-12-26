@@ -1,6 +1,6 @@
 [project]
 name = "calctool_cli"
-version = "0.2.5"
+version = "0.2.6"
 description = "Calculations tool"
 authors = [
     {name = "Becool"}
