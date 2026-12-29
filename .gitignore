@@ -1,0 +1,14 @@
+# Editors & IDE's
+.idea/
+.vscode/
+
+# macOS systeembestanden
+.DS_Store
+
+# Python & Build-bestanden
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+.pytest_cache/
